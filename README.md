@@ -8,6 +8,8 @@ AI Voice Torture Test is a small, self-hosted test bench for evaluating and comp
 
 **[Try the hosted demo →](https://ai-voice-torture-test.vercel.app/)** Listen to every provider read all ten torture tests, with speed and cost for each take. No sign-up or API key needed; to generate your own audio, run it locally (below).
 
+> **Update (December 17, 2026):** OpenAI is shutting down its text-to-speech models (tts-1, tts-1-hd and gpt-4o-mini-tts) on January 6, 2027. Until then, OpenAI works as usual here. The hosted demo's pre-recorded OpenAI samples will stay available as a reference. Support for OpenAI's replacement is planned.
+
 ## Why I built this
 
 I've had to evaluate text-to-speech providers more than once, first for podcast production and later at Traice Labs, a startup building AI personas, where the voice carried much of each persona's personality. Each time, comparing providers meant juggling playgrounds, browser tabs, and spreadsheets, and the questions that mattered were hard to answer side by side:
